@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 3
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;
