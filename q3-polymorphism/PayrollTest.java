@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 3
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
