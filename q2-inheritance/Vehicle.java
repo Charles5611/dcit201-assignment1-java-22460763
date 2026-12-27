@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 2
 public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
 
