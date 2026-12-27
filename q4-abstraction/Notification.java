@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 4
 public abstract class Notification {
     private final String recipient;
     private final String message;
