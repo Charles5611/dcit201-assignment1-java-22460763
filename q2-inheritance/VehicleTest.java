@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 2
 public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] vehicles = {
