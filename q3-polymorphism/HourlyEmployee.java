@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 3
 public class HourlyEmployee extends Employee {
     private double hourlyRate;
     private double hoursWorked;
