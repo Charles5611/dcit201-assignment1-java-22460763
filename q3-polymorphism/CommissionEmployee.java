@@ -1,3 +1,4 @@
+// Name: Charles Akuffo | Student ID: 22460763 | Question 3
 public class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;
